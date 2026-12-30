@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { createClient } from "@/lib/supabase/server";
+import { createClient } from "../../../lib/supabase/server";
 import { SignOutButton } from "@/components/SignOutButton";
 import { ShieldCheck, Clock, UserCheck } from "lucide-react";
 
